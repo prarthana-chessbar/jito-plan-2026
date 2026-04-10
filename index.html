@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JITO Digital Transformation Plan 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink: #0a0a0a;
+    --ink-soft: #3a3a3a;
+    --ink-muted: #6b6b6b;
+    --surface: #f7f6f3;
+    --white: #ffffff;
+    --accent: #e8440a;
+    --accent-soft: #fff1ec;
+    --gold: #c9a84c;
+    --teal: #0d7c66;
+    --teal-soft: #e6f4f1;
+    --border: #e2e0da;
+    --p0-crit: #ffeaea;
+    --p0-high: #fff4ec;
+    --p1: #fefce8;
+    --p2: #edfaed;
+    --font-display: 'Syne', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── NAV ─────────────────────────────────────── */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(247,246,243,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 48px;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 56px;
+  }
+  .nav-logo {
+    font-family: var(--font-display);
+    font-weight: 800; font-size: 14px;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--ink);
+  }
+  .nav-logo span { color: var(--accent); }
+  .nav-links {
+    display: flex; gap: 32px; list-style: none;
+  }
+  .nav-links a {
+    font-size: 13px; font-weight: 500;
+    color: var(--ink-muted); text-decoration: none;
+    transition: color 0.2s;
+    letter-spacing: 0.02em;
+  }
+  .nav-links a:hover { color: var(--ink); }
+  .nav-tag {
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--accent);
+    border: 1.5px solid var(--accent);
+    padding: 4px 10px; border-radius: 4px;
+  }
+
+  /* ── HERO ─────────────────────────────────────── */
+  .hero {
+    padding: 100px 48px 80px;
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 340px; gap: 80px; align-items: end;
+  }
+  .hero-eyebrow {
+    font-family: var(--font-display);
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 20px;
+  }
+  .hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(42px, 5.5vw, 72px);
+    font-weight: 800; line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .hero-title em {
+    font-style: normal;
+    -webkit-text-stroke: 1.5px var(--ink);
+    color: transparent;
+  }
+  .hero-subtitle {
+    margin-top: 28px;
+    font-size: 17px; font-weight: 300;
+    color: var(--ink-soft);
+    max-width: 520px; line-height: 1.7;
+  }
+  .hero-meta {
+    margin-top: 40px;
+    display: flex; gap: 32px;
+  }
+  .hero-meta-item label {
+    display: block; font-size: 11px; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--ink-muted); margin-bottom: 4px;
+  }
+  .hero-meta-item span {
+    font-family: var(--font-display);
+    font-size: 14px; font-weight: 700;
+    color: var(--ink);
+  }
+  .hero-sidebar {
+    padding: 32px;
+    background: var(--ink);
+    border-radius: 16px;
+    color: var(--white);
+  }
+  .hero-sidebar h3 {
+    font-family: var(--font-display);
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 20px;
+  }
+  .stat-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 20px;
+  }
+  .stat { }
+  .stat .num {
+    font-family: var(--font-display);
+    font-size: 28px; font-weight: 800;
+    color: var(--white); line-height: 1;
+  }
+  .stat .lbl {
+    font-size: 11px; font-weight: 400;
+    color: rgba(255,255,255,0.5);
+    margin-top: 4px; line-height: 1.3;
+  }
+  .stat-divider { grid-column: 1/-1; height: 1px; background: rgba(255,255,255,0.1); }
+
+  /* ── DIVIDER ─────────────────────────────────── */
+  .section-divider {
+    max-width: 1200px; margin: 0 auto;
+    border: none; border-top: 1px solid var(--border);
+  }
+
+  /* ── SECTION WRAPPER ─────────────────────────── */
+  .section {
+    max-width: 1200px; margin: 0 auto;
+    padding: 72px 48px;
+  }
+  .section-sm { padding: 48px 48px; }
+
+  .section-label {
+    font-family: var(--font-display);
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 12px;
+  }
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(26px, 3vw, 38px);
+    font-weight: 800; line-height: 1.1;
+    letter-spacing: -0.02em; color: var(--ink);
+    margin-bottom: 16px;
+  }
+  .section-body {
+    font-size: 15px; color: var(--ink-soft);
+    max-width: 680px; line-height: 1.75;
+    margin-bottom: 40px;
+  }
+
+  /* ── DIAGNOSIS CARDS ─────────────────────────── */
+  .diagnosis-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+    margin-bottom: 48px;
+  }
+  .diag-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .diag-card:hover { transform: translateY(-3px); box-shadow: 0 8px 32px rgba(0,0,0,0.08); }
+  .diag-card.alert { border-color: #fca5a5; background: #fff8f8; }
+  .diag-icon {
+    width: 36px; height: 36px; border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px; margin-bottom: 16px;
+    background: var(--accent-soft);
+  }
+  .diag-card.alert .diag-icon { background: #fee2e2; }
+  .diag-title {
+    font-family: var(--font-display);
+    font-size: 14px; font-weight: 700; color: var(--ink);
+    margin-bottom: 8px;
+  }
+  .diag-body { font-size: 13px; color: var(--ink-muted); line-height: 1.6; }
+
+  /* ── STRATEGY STRIP ──────────────────────────── */
+  .strategy-strip {
+    background: var(--ink);
+    padding: 64px 48px;
+  }
+  .strategy-strip .inner { max-width: 1200px; margin: 0 auto; }
+  .strategy-strip .section-label { color: var(--gold); }
+  .strategy-strip .section-title { color: var(--white); }
+  .strategy-strip .section-body { color: rgba(255,255,255,0.6); max-width: 580px; }
+  .strategy-pillars {
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px;
+    margin-top: 40px;
+  }
+  .pillar {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 10px;
+    padding: 24px 20px;
+    transition: background 0.2s;
+  }
+  .pillar:hover { background: rgba(255,255,255,0.08); }
+  .pillar-num {
+    font-family: var(--font-display);
+    font-size: 32px; font-weight: 800;
+    color: var(--accent); line-height: 1;
+    margin-bottom: 12px;
+  }
+  .pillar-title {
+    font-family: var(--font-display);
+    font-size: 13px; font-weight: 700;
+    color: var(--white); margin-bottom: 8px;
+  }
+  .pillar-body { font-size: 12px; color: rgba(255,255,255,0.45); line-height: 1.55; }
+
+  /* ── MASTER TABLE ────────────────────────────── */
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--white);
+  }
+  table {
+    width: 100%; border-collapse: collapse;
+    font-size: 13px;
+  }
+  thead tr {
+    background: var(--ink);
+  }
+  thead th {
+    padding: 14px 16px;
+    font-family: var(--font-display);
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    color: rgba(255,255,255,0.8);
+    text-align: left; white-space: nowrap;
+  }
+  tbody tr { border-bottom: 1px solid var(--border); transition: background 0.15s; }
+  tbody tr:last-child { border-bottom: none; }
+  tbody tr:hover { background: #f9f9f7; }
+  td { padding: 13px 16px; color: var(--ink-soft); vertical-align: top; line-height: 1.5; }
+  td:first-child { font-weight: 500; color: var(--ink); white-space: nowrap; }
+  .badge {
+    display: inline-block;
+    font-family: var(--font-display);
+    font-size: 10px; font-weight: 700;
+    letter-spacing: 0.06em; text-transform: uppercase;
+    padding: 3px 8px; border-radius: 4px;
+  }
+  .badge-crit { background: #fee2e2; color: #b91c1c; }
+  .badge-p0   { background: #ffedd5; color: #c2410c; }
+  .badge-p1   { background: #fef9c3; color: #854d0e; }
+  .badge-p2   { background: #dcfce7; color: #166534; }
+  .lead-tag {
+    font-size: 11px; color: var(--teal); font-weight: 500;
+    background: var(--teal-soft);
+    padding: 2px 7px; border-radius: 4px; white-space: nowrap;
+  }
+  .budget-tag {
+    font-size: 11px; font-weight: 600; color: #166534;
+    background: #dcfce7; padding: 2px 7px; border-radius: 4px;
+  }
+
+  /* ── JEAP JOURNEY ────────────────────────────── */
+  .journey-wrap {
+    position: relative;
+  }
+  .journey-steps {
+    display: flex; flex-direction: column; gap: 0;
+  }
+  .journey-step {
+    display: grid; grid-template-columns: 56px 1fr 1fr 1fr;
+    gap: 0;
+    border: 1px solid var(--border);
+    border-bottom: none;
+    background: var(--white);
+    transition: background 0.2s;
+  }
+  .journey-step:first-child { border-radius: 12px 12px 0 0; }
+  .journey-step:last-child { border-bottom: 1px solid var(--border); border-radius: 0 0 12px 12px; }
+  .journey-step:hover { background: #fafaf8; }
+  .journey-step-num {
+    background: var(--ink);
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-display); font-size: 16px; font-weight: 800;
+    color: var(--accent);
+    border-right: 1px solid var(--border);
+  }
+  .journey-step:first-child .journey-step-num { border-radius: 11px 0 0 0; }
+  .journey-step:last-child .journey-step-num { border-radius: 0 0 0 11px; }
+  .journey-cell {
+    padding: 20px 24px;
+    border-right: 1px solid var(--border);
+  }
+  .journey-cell:last-child { border-right: none; }
+  .journey-cell-label {
+    font-size: 10px; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--ink-muted);
+    margin-bottom: 6px;
+  }
+  .journey-cell-title {
+    font-family: var(--font-display);
+    font-size: 14px; font-weight: 700; color: var(--ink);
+    margin-bottom: 6px;
+  }
+  .journey-cell-body { font-size: 12.5px; color: var(--ink-soft); line-height: 1.55; }
+  .journey-kpi {
+    display: inline-block; margin-top: 8px;
+    font-size: 11px; font-weight: 600; color: var(--teal);
+    background: var(--teal-soft); padding: 2px 8px; border-radius: 4px;
+  }
+
+  /* ── RACE FRAMEWORK ──────────────────────────── */
+  .race-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+  }
+  .race-card {
+    border-radius: 14px; padding: 28px 24px;
+    border: 1px solid var(--border);
+    background: var(--white);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .race-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+  .race-letter {
+    font-family: var(--font-display);
+    font-size: 48px; font-weight: 800; line-height: 1;
+    margin-bottom: 4px;
+  }
+  .race-card:nth-child(1) .race-letter { color: var(--accent); }
+  .race-card:nth-child(2) .race-letter { color: var(--teal); }
+  .race-card:nth-child(3) .race-letter { color: var(--gold); }
+  .race-card:nth-child(4) .race-letter { color: #7c3aed; }
+  .race-word {
+    font-family: var(--font-display);
+    font-size: 13px; font-weight: 700;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--ink-muted); margin-bottom: 14px;
+  }
+  .race-goal {
+    font-size: 14px; font-weight: 500; color: var(--ink);
+    margin-bottom: 12px; line-height: 1.4;
+  }
+  .race-tactics { font-size: 12.5px; color: var(--ink-muted); line-height: 1.6; }
+
+  /* ── PHASE TIMELINE ──────────────────────────── */
+  .phases-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+  }
+  .phase-card {
+    border-radius: 14px; overflow: hidden;
+    border: 1px solid var(--border);
+    background: var(--white);
+  }
+  .phase-header {
+    padding: 20px 24px;
+    background: var(--ink); color: var(--white);
+  }
+  .phase-tag {
+    font-size: 10px; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 6px;
+  }
+  .phase-title {
+    font-family: var(--font-display);
+    font-size: 18px; font-weight: 800; line-height: 1.1;
+  }
+  .phase-time { font-size: 12px; color: rgba(255,255,255,0.45); margin-top: 4px; }
+  .phase-budget {
+    padding: 10px 24px;
+    background: #dcfce7;
+    font-size: 12px; font-weight: 700; color: #166534;
+    letter-spacing: 0.02em;
+  }
+  .phase-items { padding: 20px 24px; }
+  .phase-item {
+    display: flex; align-items: flex-start; gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 12.5px; color: var(--ink-soft); line-height: 1.4;
+  }
+  .phase-item:last-child { border-bottom: none; }
+  .phase-dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--accent); flex-shrink: 0; margin-top: 6px;
+  }
+
+  /* ── RESOURCE CARDS ──────────────────────────── */
+  .resource-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+  }
+  .resource-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px; padding: 24px;
+    transition: transform 0.2s;
+  }
+  .resource-card:hover { transform: translateY(-3px); }
+  .resource-role {
+    font-family: var(--font-display);
+    font-size: 13px; font-weight: 700; color: var(--ink);
+    margin-bottom: 6px;
+  }
+  .resource-model {
+    font-size: 12px; color: var(--ink-muted); margin-bottom: 14px; line-height: 1.5;
+  }
+  .resource-cost {
+    font-family: var(--font-display);
+    font-size: 16px; font-weight: 800; color: var(--teal);
+  }
+  .resource-cost-label { font-size: 11px; color: var(--ink-muted); margin-top: 2px; }
+
+  /* ── BUDGET TABLE ────────────────────────────── */
+  .budget-table-wrap {
+    border: 1px solid var(--border);
+    border-radius: 16px; overflow: hidden;
+    background: var(--white);
+  }
+  .budget-row {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1.2fr;
+    border-bottom: 1px solid var(--border);
+    transition: background 0.15s;
+  }
+  .budget-row:last-child { border-bottom: none; background: var(--ink); }
+  .budget-row:hover:not(:last-child) { background: #f9f9f7; }
+  .budget-row.header { background: var(--ink); }
+  .budget-cell {
+    padding: 14px 20px;
+    font-size: 13px; color: var(--ink-soft);
+    border-right: 1px solid var(--border);
+  }
+  .budget-cell:last-child { border-right: none; }
+  .budget-row.header .budget-cell {
+    font-family: var(--font-display);
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    color: rgba(255,255,255,0.7);
+  }
+  .budget-row:last-child .budget-cell {
+    color: var(--white); font-weight: 700;
+    font-family: var(--font-display);
+    border-color: rgba(255,255,255,0.1);
+  }
+
+  /* ── KPI SECTION ─────────────────────────────── */
+  .kpi-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+  }
+  .kpi-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px; padding: 24px;
+  }
+  .kpi-vertical {
+    font-family: var(--font-display);
+    font-size: 12px; font-weight: 700;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 10px;
+  }
+  .kpi-title { font-family: var(--font-display); font-size: 16px; font-weight: 700; color: var(--ink); margin-bottom: 12px; }
+  .kpi-metric {
+    display: flex; align-items: center; gap: 8px;
+    padding: 6px 0; border-bottom: 1px solid var(--border);
+    font-size: 12.5px; color: var(--ink-soft);
+  }
+  .kpi-metric:last-child { border-bottom: none; }
+  .kpi-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--teal); flex-shrink: 0; }
+
+  /* ── WORKSTREAMS ─────────────────────────────── */
+  .ws-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+  }
+  .ws-card {
+    border-radius: 14px; overflow: hidden;
+    border: 1px solid var(--border);
+    background: var(--white);
+  }
+  .ws-header {
+    background: var(--ink); padding: 20px 22px;
+  }
+  .ws-letter {
+    font-family: var(--font-display);
+    font-size: 36px; font-weight: 800; color: var(--accent);
+    line-height: 1;
+  }
+  .ws-name {
+    font-family: var(--font-display);
+    font-size: 14px; font-weight: 700;
+    color: var(--white); margin-top: 4px;
+  }
+  .ws-body { padding: 20px 22px; }
+  .ws-desc { font-size: 12.5px; color: var(--ink-soft); line-height: 1.6; margin-bottom: 14px; }
+  .ws-lead {
+    font-size: 11px; font-weight: 600; color: var(--teal);
+    background: var(--teal-soft); padding: 3px 8px;
+    border-radius: 4px; display: inline-block;
+  }
+
+  /* ── AUTOMATION SPLIT ────────────────────────── */
+  .auto-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+    border: 1px solid var(--border); border-radius: 16px; overflow: hidden;
+  }
+  .auto-col { padding: 32px; background: var(--white); }
+  .auto-col.human { background: #fffbf0; border-left: 1px solid var(--border); }
+  .auto-col-title {
+    font-family: var(--font-display);
+    font-size: 15px; font-weight: 800; color: var(--ink);
+    margin-bottom: 6px;
+  }
+  .auto-col-pct {
+    font-family: var(--font-display);
+    font-size: 48px; font-weight: 800; line-height: 1;
+    margin-bottom: 16px;
+  }
+  .auto-col.ai .auto-col-pct { color: var(--teal); }
+  .auto-col.human .auto-col-pct { color: var(--gold); }
+  .auto-item {
+    display: flex; align-items: flex-start; gap: 10px;
+    padding: 8px 0; border-bottom: 1px solid var(--border);
+    font-size: 13px; color: var(--ink-soft);
+  }
+  .auto-item:last-child { border-bottom: none; }
+  .auto-item span { font-size: 14px; }
+
+  /* ── FOOTER ──────────────────────────────────── */
+  footer {
+    background: var(--ink);
+    padding: 48px;
+    margin-top: 80px;
+  }
+  .footer-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .footer-text {
+    font-family: var(--font-display);
+    font-size: 20px; font-weight: 800; color: var(--white);
+  }
+  .footer-text em { color: var(--accent); font-style: normal; }
+  .footer-right { text-align: right; }
+  .footer-author { font-size: 13px; color: rgba(255,255,255,0.5); }
+  .footer-author strong { color: var(--white); font-weight: 600; }
+  .footer-tag {
+    display: inline-block; margin-top: 10px;
+    font-size: 11px; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--gold);
+    border: 1px solid rgba(201,168,76,0.4);
+    padding: 4px 12px; border-radius: 4px;
+  }
+
+  /* ── UTILITY ─────────────────────────────────── */
+  .mt-8 { margin-top: 8px; }
+  .mt-16 { margin-top: 16px; }
+  .mt-32 { margin-top: 32px; }
+  .dark-section { background: #0f0f0f; }
+
+  /* ── ANIMATIONS ──────────────────────────────── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .hero-eyebrow { animation: fadeUp 0.5s ease both; }
+  .hero-title   { animation: fadeUp 0.5s 0.1s ease both; }
+  .hero-subtitle{ animation: fadeUp 0.5s 0.2s ease both; }
+  .hero-meta    { animation: fadeUp 0.5s 0.3s ease both; }
+  .hero-sidebar { animation: fadeUp 0.5s 0.4s ease both; }
+
+  @media (max-width: 900px) {
+    nav { padding: 0 24px; }
+    .hero { grid-template-columns: 1fr; padding: 60px 24px 48px; gap: 40px; }
+    .section { padding: 48px 24px; }
+    .strategy-strip { padding: 48px 24px; }
+    .strategy-pillars { grid-template-columns: repeat(2, 1fr); }
+    .diagnosis-grid { grid-template-columns: 1fr; }
+    .race-grid { grid-template-columns: 1fr 1fr; }
+    .phases-grid { grid-template-columns: 1fr 1fr; }
+    .resource-grid { grid-template-columns: 1fr 1fr; }
+    .kpi-grid { grid-template-columns: 1fr; }
+    .ws-grid { grid-template-columns: 1fr 1fr; }
+    .budget-row { grid-template-columns: 1fr 1fr; }
+    .footer-inner { flex-direction: column; gap: 24px; text-align: center; }
+    .footer-right { text-align: center; }
+    .journey-step { grid-template-columns: 40px 1fr; }
+    .journey-cell:nth-child(3), .journey-cell:nth-child(4) { display: none; }
+    .nav-links { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">JITO <span>2026</span></div>
+  <ul class="nav-links">
+    <li><a href="#diagnosis">Diagnosis</a></li>
+    <li><a href="#plan">Plan</a></li>
+    <li><a href="#jeap">JEAP Journey</a></li>
+    <li><a href="#roadmap">Roadmap</a></li>
+    <li><a href="#budget">Budget</a></li>
+  </ul>
+  <span class="nav-tag">April 2026</span>
+</nav>
+
+<!-- HERO -->
+<section style="max-width:1200px;margin:0 auto;padding:0 48px;">
+  <div class="hero" style="padding-left:0;padding-right:0;">
+    <div>
+      <div class="hero-eyebrow">Digital Transformation Plan 2026</div>
+      <h1 class="hero-title">Building JITO's<br><em>Next Chapter</em></h1>
+      <p class="hero-subtitle">
+        A community-driven blueprint to modernize JITO's digital infrastructure,
+        unify 13 verticals under one operating system, and compound the impact
+        JITO already creates for 18,000+ members across India and the world.
+      </p>
+      <div class="hero-meta">
+        <div class="hero-meta-item">
+          <label>Author</label>
+          <span>Prarthana Jain</span>
+        </div>
+        <div class="hero-meta-item">
+          <label>Scope</label>
+          <span>All JITO Verticals</span>
+        </div>
+        <div class="hero-meta-item">
+          <label>Model</label>
+          <span>Student Volunteer-Led</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-sidebar">
+      <h3>JITO at a Glance</h3>
+      <div class="stat-grid">
+        <div class="stat"><div class="num">18,095+</div><div class="lbl">Members worldwide</div></div>
+        <div class="stat"><div class="num">73</div><div class="lbl">Chapters across India</div></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><div class="num">31</div><div class="lbl">International locations</div></div>
+        <div class="stat"><div class="num">Rs 468 Cr</div><div class="lbl">Corpus built</div></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><div class="num">1,010+</div><div class="lbl">JEAP students helped</div></div>
+        <div class="stat"><div class="num">Rs 150 Cr+</div><div class="lbl">Invested via JIIF</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider" style="margin:0 48px;">
+
+<!-- DIAGNOSIS -->
+<section class="section" id="diagnosis">
+  <div class="section-label">The Real Problem</div>
+  <h2 class="section-title">It is not a marketing problem.<br>It is a fragmentation problem.</h2>
+  <p class="section-body">
+    JITO has scale, corpus, and community. What it lacks is a shared digital operating system.
+    Each vertical is an island. Members who join for Jobs do not discover JEAP.
+    Students who receive loans do not return as chapter ambassadors or JBN members.
+    The network effect is being wasted.
+  </p>
+
+  <div class="diagnosis-grid">
+    <div class="diag-card alert">
+      <div class="diag-icon">🚨</div>
+      <div class="diag-title">Live Bug: JITO Minority</div>
+      <div class="diag-body">A popup reading "Our Spring Sale Has Started" is currently live on the JITO Minority page. Immediately damages trust on a mission-driven welfare site.</div>
+    </div>
+    <div class="diag-card alert">
+      <div class="diag-icon">⚠️</div>
+      <div class="diag-title">JITO Jobs: Placeholder Text Visible</div>
+      <div class="diag-body">"disclaimerText", "recruitmentDisclaimer", and "Loading companies..." appear as rendered text on live pages seen by job seekers and employers.</div>
+    </div>
+    <div class="diag-card alert">
+      <div class="diag-icon">🔗</div>
+      <div class="diag-title">CFE Links to temp.jito.org</div>
+      <div class="diag-body">The main JITO site directs users to a non-production URL for the Centre for Excellence. Signals weak product ownership and no QA process.</div>
+    </div>
+    <div class="diag-card">
+      <div class="diag-icon">📱</div>
+      <div class="diag-title">App OTP Crash (Since 2022)</div>
+      <div class="diag-body">JITO World App crashes on OTP entry at login. Reported in the App Store since 2022 and still unresolved. No growth initiative will work on a broken foundation.</div>
+    </div>
+    <div class="diag-card">
+      <div class="diag-icon">📊</div>
+      <div class="diag-title">No Shared Analytics</div>
+      <div class="diag-body">No unified funnel measurement across verticals. No CRM. No shared QA standard. Each vertical operates in isolation with no way to compound results.</div>
+    </div>
+    <div class="diag-card">
+      <div class="diag-icon">🔄</div>
+      <div class="diag-title">No Lifecycle Communication</div>
+      <div class="diag-body">A student who receives a JEAP loan is never nurtured back into the community as a volunteer, employer, or JBN member. The loop is never closed.</div>
+    </div>
+  </div>
+
+  <div style="background:var(--accent-soft);border:1px solid #fca5a5;border-radius:12px;padding:24px 28px;max-width:780px;">
+    <div style="font-family:var(--font-display);font-size:15px;font-weight:800;color:var(--accent);margin-bottom:8px;">The fix</div>
+    <p style="font-size:14px;color:var(--ink-soft);line-height:1.7;">
+      Build one shared operating layer: one design system, one CRM, one QA standard, one analytics stack,
+      one governance cadence. Built almost entirely by student volunteers, many of whom are JEAP beneficiaries
+      who want to give back. Then grow each vertical on top of that foundation.
+    </p>
+  </div>
+</section>
+
+<!-- STRATEGY STRIP -->
+<div class="strategy-strip" id="plan">
+  <div class="inner">
+    <div class="section-label">Strategic Direction</div>
+    <h2 class="section-title">Five things to do first</h2>
+    <p class="section-body">Before any marketing spend or new feature, these five structural moves create the foundation everything else builds on.</p>
+    <div class="strategy-pillars">
+      <div class="pillar">
+        <div class="pillar-num">01</div>
+        <div class="pillar-title">Fix JEAP First</div>
+        <div class="pillar-body">The clearest service + impact + trust play. Redesign the entire student journey end to end: from eligibility to disbursement to alumni engagement.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">02</div>
+        <div class="pillar-title">Shared Digital Governance</div>
+        <div class="pillar-body">One design system, one QA checklist before anything goes live, one content standard, one analytics framework, one monthly product review.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">03</div>
+        <div class="pillar-title">Single CRM Backbone</div>
+        <div class="pillar-body">Tag all audiences: students, donors, employers, job seekers, founders, investors, chapter leads. Without this, growth stays event-led and manual.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">04</div>
+        <div class="pillar-title">Chapters as Growth Engines</div>
+        <div class="pillar-body">73 chapters with inconsistent execution. Give each one launch kits, WhatsApp templates, event playbooks, lead capture forms, and a local dashboard.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">05</div>
+        <div class="pillar-title">Build Journeys, Not Websites</div>
+        <div class="pillar-body">Each vertical needs one north-star user journey from first touch to outcome. Stop building pages. Start building funnels with clear milestones and handoffs.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MASTER PLAN TABLE -->
+<section class="section">
+  <div class="section-label">All Initiatives</div>
+  <h2 class="section-title">Vertical-wise improvement plan</h2>
+  <p class="section-body">25 initiatives across all JITO verticals, prioritized and mapped to student leads, timelines, and realistic budgets under the volunteer model.</p>
+
+  <div style="display:flex;gap:10px;margin-bottom:24px;flex-wrap:wrap;">
+    <span class="badge badge-crit">P0 Critical</span>
+    <span class="badge badge-p0">P0 High</span>
+    <span class="badge badge-p1">P1 Medium-High</span>
+    <span class="badge badge-p2">P2 Future</span>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Vertical</th>
+          <th>Initiative</th>
+          <th>Priority</th>
+          <th>Impact</th>
+          <th>Student Lead</th>
+          <th>Timeline</th>
+          <th>AI %</th>
+          <th>Budget</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Shared / Apex</td><td>Central Product + Growth office. Shared QA checklist, design system, content standards, analytics framework, monthly review cadence across all verticals.</td><td><span class="badge badge-crit">P0 Critical</span></td><td>Very High</td><td><span class="lead-tag">Lead 1: Program Manager</span></td><td>2-4 weeks</td><td>30%</td><td><span class="budget-tag">Nil</span></td></tr>
+        <tr><td>All Verticals</td><td>Website QA audit: fix Spring Sale popup on Minority, placeholder text on Jobs, temp.jito.org for CFE, all broken links. Immediate credibility fix.</td><td><span class="badge badge-crit">P0 Critical</span></td><td>High</td><td><span class="lead-tag">Lead 5: QA Pod (3-4 students)</span></td><td>2-3 weeks</td><td>20%</td><td><span class="budget-tag">Nil</span></td></tr>
+        <tr><td>JITO World App</td><td>Fix OTP crash on login (reported since 2022, unresolved). Fix all critical bugs. Enforce 99% uptime. No growth initiative sticks on a broken foundation.</td><td><span class="badge badge-crit">P0 Critical</span></td><td>Very High</td><td><span class="lead-tag">Lead 8: Tech Lead</span></td><td>3 weeks</td><td>100% Dev</td><td><span class="budget-tag">Nil</span></td></tr>
+        <tr><td>Shared Data</td><td>Unified dashboard for chapters, applicants, donors, employers, events, and conversions. Leadership funds on evidence, not anecdotes.</td><td><span class="badge badge-crit">P0 Critical</span></td><td>Very High</td><td><span class="lead-tag">Lead 12: Data Analyst</span></td><td>4-6 weeks</td><td>60%</td><td><span class="budget-tag">Nil (Looker Studio)</span></td></tr>
+        <tr><td>Shared CRM</td><td>Single CRM backbone tagging all audiences across verticals: vertical, city, chapter, lifecycle stage, last action, consent, assigned owner.</td><td><span class="badge badge-crit">P0 Critical</span></td><td>Very High</td><td><span class="lead-tag">Lead 2: Ops Lead</span></td><td>4-6 weeks</td><td>60%</td><td><span class="budget-tag">Nil (HubSpot free)</span></td></tr>
+        <tr><td>JEAP</td><td>Full student journey redesign: eligibility wizard, dynamic doc checklist by student type, progress bar, case status tracker, WhatsApp nudges, helpdesk with ticket numbers, reviewer SLA dashboard.</td><td><span class="badge badge-p0">P0 High</span></td><td>Very High</td><td><span class="lead-tag">Lead 3 + Lead 4</span></td><td>6-10 weeks MVP</td><td>65-75%</td><td><span class="budget-tag">Rs 5-15K</span></td></tr>
+        <tr><td>JEAP</td><td>Document verification workflow. OCR-based doc naming and sorting. Auto-flag missing fields. Internal reviewer prioritization queue. Eliminates clarification loops.</td><td><span class="badge badge-p0">P0 High</span></td><td>Very High</td><td><span class="lead-tag">Lead 4: Ops Lead</span></td><td>4-8 weeks</td><td>75%</td><td><span class="budget-tag">Nil (open-source OCR)</span></td></tr>
+        <tr><td>JEAP</td><td>City-specific outreach in Tier 2 and 3 Jain-dense cities: Bikaner, Jalgaon, Amravati, Jaisalmer, Sikar. Chapter ambassador program at colleges. WhatsApp broadcast per city.</td><td><span class="badge badge-p0">P0 High</span></td><td>Very High</td><td><span class="lead-tag">Lead 6: Growth Lead</span></td><td>4-6 weeks</td><td>50%</td><td><span class="budget-tag">Rs 5-10K ads</span></td></tr>
+        <tr><td>JITO Jobs</td><td>Fix all placeholder text and broken states. Rebuild candidate funnel. Fix employer onboarding. Chapter job-fair CRM to track attendees and placements per city.</td><td><span class="badge badge-p0">P0 High</span></td><td>High</td><td><span class="lead-tag">Lead 7: Product + coordinators</span></td><td>4-6 weeks</td><td>55%</td><td><span class="budget-tag">Nil</span></td></tr>
+        <tr><td>JITO Jobs</td><td>Placement outcomes dashboard: placements made, average salary, industry breakdown, chapter-wise conversion. Shared monthly with JITO leadership.</td><td><span class="badge badge-p0">P0 High</span></td><td>High</td><td><span class="lead-tag">Lead 12: Data student</span></td><td>6 weeks</td><td>70%</td><td><span class="budget-tag">Nil</span></td></tr>
+        <tr><td>JITO World App</td><td>Redesign onboarding: guided tour, membership tier explainer, feature discovery. Reduce time-to-value from first login. Mobile-first across all screens.</td><td><span class="badge badge-p1">P1</span></td><td>High</td><td><span class="lead-tag">Lead 8: Tech + UX student</span></td><td>6 weeks</td><td>40%</td><td><span class="budget-tag">Nil</span></td></tr>
+        <tr><td>JITO World App</td><td>Integrate all verticals (Jobs, JEAP, Matrimony, Sports, JBN) in one unified dashboard. Single login across all JITO properties.</td><td><span class="badge badge-p1">P1</span></td><td>High</td><td><span class="lead-tag">Lead 8: Tech Lead</span></td><td>3-4 months</td><td>60%</td><td><span class="budget-tag">Rs 5-10K</span></td></tr>
+        <tr><td>JBN + JPoint</td><td>Business networking funnel: asks posted to referrals made to meetings booked to deals closed. Monthly leaderboard for top chapters. Measurable economic empowerment.</td><td><span class="badge badge-p1">P1</span></td><td>High</td><td><span class="lead-tag">Lead 9: Business ops student</span></td><td>8-12 weeks</td><td>45%</td><td><span class="budget-tag">Nil</span></td></tr>
+        <tr><td>JBN</td><td>Searchable, verified national Jain business directory with categories and ratings. Currently fragmented across 73 chapter sites.</td><td><span class="badge badge-p1">P1</span></td><td>High</td><td><span class="lead-tag">Lead 9</span></td><td>3 months</td><td>60%</td><td><span class="budget-tag">Nil (Airtable free)</span></td></tr>
+        <tr><td>JIIF</td><td>Pitch submission portal, pipeline tracker, mentor matching post-events, post-event conversion tracking. Makes a strong platform far more discoverable.</td><td><span class="badge badge-p1">P1</span></td><td>High</td><td><span class="lead-tag">Lead 10: Startup ops student</span></td><td>6-10 weeks</td><td>50%</td><td><span class="budget-tag">Nil</span></td></tr>
+        <tr><td>JIIF</td><td>Partner with Jain student groups at IIT, IIM, BITS to source early-stage founders. Run annual JITO Startup Challenge.</td><td><span class="badge badge-p1">P1</span></td><td>High</td><td><span class="lead-tag">Lead 10</span></td><td>4 months</td><td>20%</td><td><span class="budget-tag">Nil</span></td></tr>
+        <tr><td>JATF</td><td>Admissions funnel, alumni outcomes dashboard, city-wise demand planning. Build mentorship matching. 524+ aspirants placed is a massive story that is completely undermarketed.</td><td><span class="badge badge-p1">P1</span></td><td>Medium-High</td><td><span class="lead-tag">Lead 11: Content + education</span></td><td>6-8 weeks</td><td>55%</td><td><span class="budget-tag">Nil</span></td></tr>
+        <tr><td>JITO Minority</td><td>Remove Spring Sale popup immediately. Add personalized scheme finder, application help flows, scheme expiry alerts. Huge usefulness potential, very weak current UX.</td><td><span class="badge badge-p1">P1</span></td><td>Medium-High</td><td><span class="lead-tag">Lead 5: QA + content</span></td><td>6-8 weeks</td><td>70%</td><td><span class="budget-tag">Nil</span></td></tr>
+        <tr><td>Chapters (All 73)</td><td>Launch kits: campaign templates, WhatsApp message templates, lead capture forms, event playbooks, local dashboard, monthly leaderboard. Chapters as growth engines, not just event organizers.</td><td><span class="badge badge-p1">P1</span></td><td>High</td><td><span class="lead-tag">Lead 6: Growth student</span></td><td>6 weeks to build</td><td>60%</td><td><span class="budget-tag">Nil</span></td></tr>
+        <tr><td>Growth Marketing</td><td>Unified content calendar across 73 chapters. Brand guidelines, posting templates, tone of voice. WhatsApp Business API for JEAP deadlines, job postings, events. Segmented by city and vertical.</td><td><span class="badge badge-p1">P1</span></td><td>High</td><td><span class="lead-tag">Lead 6: Content student</span></td><td>4 weeks</td><td>80%</td><td><span class="budget-tag">Rs 1-3K/month</span></td></tr>
+        <tr><td>JITO Jobs</td><td>AI career readiness tools: resume review, mock interview, skill-gap assessment embedded in platform. Partner with CFE (Centre for Excellence).</td><td><span class="badge badge-p2">P2</span></td><td>Medium</td><td><span class="lead-tag">Lead 7: Product student</span></td><td>3 months</td><td>85%</td><td><span class="budget-tag">Nil</span></td></tr>
+        <tr><td>JITO Matrimony</td><td>Verified profile badges, AI compatibility scoring, privacy-first messaging, profile completion nudges. High emotional-stakes product where trust is everything.</td><td><span class="badge badge-p2">P2</span></td><td>Medium-High</td><td><span class="lead-tag">Lead 13: Product student</span></td><td>4 months</td><td>80%</td><td><span class="budget-tag">Nil to Rs 5K</span></td></tr>
+        <tr><td>JITO Sports</td><td>Athlete discovery portal: registration, sport-wise categorization, chapter-level scouting. Sponsorship deck for Jain businesses. Annual JITO Sports awards.</td><td><span class="badge badge-p2">P2</span></td><td>Medium</td><td><span class="lead-tag">Lead 14: Sports ops</span></td><td>8-12 weeks</td><td>35%</td><td><span class="budget-tag">Nil</span></td></tr>
+        <tr><td>JEAP</td><td>Post-sanction alumni engagement: JEAP beneficiary network, annual impact survey, alumni as mentors. 1,010+ beneficiaries are completely untapped as a community asset.</td><td><span class="badge badge-p2">P2</span></td><td>Medium</td><td><span class="lead-tag">Lead 4: Ops student</span></td><td>3-4 months</td><td>50%</td><td><span class="budget-tag">Nil</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- JEAP JOURNEY -->
+<section style="background:var(--white);border-top:1px solid var(--border);border-bottom:1px solid var(--border);" id="jeap">
+  <div class="section">
+    <div class="section-label">Highest Priority Vertical</div>
+    <h2 class="section-title">JEAP student journey,<br>redesigned end to end</h2>
+    <p class="section-body">JEAP is the single highest-impact vertical to fix first. The current journey has 24-48 hour email turnarounds, no real-time status, and a 6-section form with no save-progress feature. Every stage below gets redesigned.</p>
+
+    <div class="journey-steps" style="margin-bottom:40px;">
+      <div class="journey-step">
+        <div class="journey-step-num">1</div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">Stage</div>
+          <div class="journey-cell-title">Awareness</div>
+          <div class="journey-cell-body">Student hears about JEAP via chapter or friend</div>
+        </div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">Improvement</div>
+          <div class="journey-cell-body">City-level WhatsApp campaigns, small Meta ad budget in Tier 2 cities, chapter ambassador program at colleges</div>
+        </div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">AI + KPI</div>
+          <div class="journey-cell-body">AI chatbot answers FAQs 24x7. WhatsApp bot qualifies leads automatically.<div class="journey-kpi">Target: 40% awareness-to-application rate</div></div>
+        </div>
+      </div>
+      <div class="journey-step">
+        <div class="journey-step-num">2</div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">Stage</div>
+          <div class="journey-cell-title">Eligibility Check</div>
+          <div class="journey-cell-body">Student visits site, uncertain if they qualify</div>
+        </div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">Improvement</div>
+          <div class="journey-cell-body">2-minute "Can I apply?" wizard. Plain language, no jargon, mobile-first. Instant result with next step guidance.</div>
+        </div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">AI + KPI</div>
+          <div class="journey-cell-body">Dynamic form logic shows result based on course, income, and loan amount inputs.<div class="journey-kpi">Target: below 20% drop-off at this step</div></div>
+        </div>
+      </div>
+      <div class="journey-step">
+        <div class="journey-step-num">3</div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">Stage</div>
+          <div class="journey-cell-title">Application</div>
+          <div class="journey-cell-body">Fills 6-section form. High drop-off due to complexity and no save-progress.</div>
+        </div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">Improvement</div>
+          <div class="journey-cell-body">Adaptive smart form that saves progress. Dynamic checklist: India UG, India PG, and Abroad PG each show different document requirements.</div>
+        </div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">AI + KPI</div>
+          <div class="journey-cell-body">AI auto-validates doc uploads (resolution, completeness). Pre-fills from Aadhaar or DigiLocker where possible.<div class="journey-kpi">Target: 85% form completion rate</div></div>
+        </div>
+      </div>
+      <div class="journey-step">
+        <div class="journey-step-num">4</div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">Stage</div>
+          <div class="journey-cell-title">Document Verification</div>
+          <div class="journey-cell-body">Student emails docs. 24-48 hour response. No status visibility.</div>
+        </div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">Improvement</div>
+          <div class="journey-cell-body">Real-time doc status tracker. Checklist shows pending vs. verified. Automated alerts for missing items sent immediately.</div>
+        </div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">AI + KPI</div>
+          <div class="journey-cell-body">OCR parser extracts and validates key fields. Flags mismatches automatically.<div class="journey-kpi">Target: under 4-hour verification time</div></div>
+        </div>
+      </div>
+      <div class="journey-step">
+        <div class="journey-step-num">5</div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">Stage</div>
+          <div class="journey-cell-title">Sanction + Disbursement</div>
+          <div class="journey-cell-body">Student waits with no update. Ad-hoc email follow-up only.</div>
+        </div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">Improvement</div>
+          <div class="journey-cell-body">Automated approval workflow with escalation rules. WhatsApp and email notification at every stage change. Disbursement schedule dashboard.</div>
+        </div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">AI + KPI</div>
+          <div class="journey-cell-body">AI decision support for review committee on borderline cases. Final approval stays human.<div class="journey-kpi">Target: 5 business days to sanction</div></div>
+        </div>
+      </div>
+      <div class="journey-step">
+        <div class="journey-step-num">6</div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">Stage</div>
+          <div class="journey-cell-title">Alumni Engagement</div>
+          <div class="journey-cell-body">Zero post-loan engagement. 1,010+ beneficiaries completely untapped.</div>
+        </div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">Improvement</div>
+          <div class="journey-cell-body">JEAP alumni network. Annual impact survey. Alumni listed as mentors for new applicants in the same field or city. The loop closes back into JITO.</div>
+        </div>
+        <div class="journey-cell">
+          <div class="journey-cell-label">AI + KPI</div>
+          <div class="journey-cell-body">AI matches alumni mentors by field, city, and institution type.<div class="journey-kpi">Target: alumni referral applications</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="auto-grid">
+      <div class="auto-col ai">
+        <div class="auto-col-pct">65-75%</div>
+        <div class="auto-col-title">Automate with AI</div>
+        <div style="font-size:12px;color:var(--ink-muted);margin-bottom:20px;">Operational support that should never need a human</div>
+        <div class="auto-item"><span>🤖</span> Document checklist generation</div>
+        <div class="auto-item"><span>🤖</span> OCR doc naming, sorting, field extraction</div>
+        <div class="auto-item"><span>🤖</span> Missing-doc alerts and follow-up nudges</div>
+        <div class="auto-item"><span>🤖</span> Reviewer prioritization queue</div>
+        <div class="auto-item"><span>🤖</span> FAQ chatbot on website and WhatsApp</div>
+        <div class="auto-item"><span>🤖</span> Repayment reminder sequences</div>
+        <div class="auto-item"><span>🤖</span> Analytics dashboards and impact reports</div>
+      </div>
+      <div class="auto-col human">
+        <div class="auto-col-pct">20-30%</div>
+        <div class="auto-col-title">Keep Human</div>
+        <div style="font-size:12px;color:var(--ink-muted);margin-bottom:20px;">Decisions that require judgment, empathy, and discretion</div>
+        <div class="auto-item"><span>🧑</span> Final review for exceptional or borderline cases</div>
+        <div class="auto-item"><span>🧑</span> Financial hardship judgment calls</div>
+        <div class="auto-item"><span>🧑</span> Counselling for students and parents</div>
+        <div class="auto-item"><span>🧑</span> Appeals and escalations</div>
+        <div class="auto-item"><span>🧑</span> Donor relationship management</div>
+        <div class="auto-item"><span>🧑</span> Decisions involving income ambiguity</div>
+        <div class="auto-item"><span>🧑</span> Discretionary grants above standard limits</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GROWTH FRAMEWORK -->
+<section class="section">
+  <div class="section-label">Growth Model</div>
+  <h2 class="section-title">The RACE framework</h2>
+  <p class="section-body">Not "more posts." A structured Reach-Act-Convert-Engage model applied across all verticals, run almost entirely by student volunteers with AI assistance.</p>
+  <div class="race-grid">
+    <div class="race-card">
+      <div class="race-letter">R</div>
+      <div class="race-word">Reach</div>
+      <div class="race-goal">Get JITO in front of more Jains, especially in Tier 2 and 3 cities</div>
+      <div class="race-tactics">Geo-targeted Meta ads in Bikaner, Jalgaon, Amravati. SEO for "Jain education loan" and "jobs for Jains". PR in Jain community publications. WhatsApp group seeding via chapters.</div>
+    </div>
+    <div class="race-card">
+      <div class="race-letter">A</div>
+      <div class="race-word">Act</div>
+      <div class="race-goal">Convert reach into registrations with zero friction</div>
+      <div class="race-tactics">Smart landing pages per vertical. WhatsApp CTA buttons. 2-minute eligibility bots. Referral incentives for chapter ambassadors who bring in new applicants.</div>
+    </div>
+    <div class="race-card">
+      <div class="race-letter">C</div>
+      <div class="race-word">Convert</div>
+      <div class="race-goal">Turn registrants into active users within 48 hours</div>
+      <div class="race-tactics">JEAP onboarding email sequence. WhatsApp nurture per stage. Chapter-level student mentors follow up with new applicants within 48 hours of registration.</div>
+    </div>
+    <div class="race-card">
+      <div class="race-letter">E</div>
+      <div class="race-word">Engage</div>
+      <div class="race-goal">Keep members active and bring them back into the community loop</div>
+      <div class="race-tactics">Monthly chapter impact newsletters. JITO Jobs weekly job digest. JEAP beneficiary spotlights. Alumni success stories. The loop from student to volunteer to chapter leader.</div>
+    </div>
+  </div>
+</section>
+
+<!-- WORKSTREAMS -->
+<section style="background:var(--white);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="section">
+    <div class="section-label">Execution Structure</div>
+    <h2 class="section-title">Four workstreams running in parallel</h2>
+    <p class="section-body">All 25 initiatives fall into four parallel workstreams, each owned by a student lead. They can run simultaneously once leads are assigned in week one.</p>
+    <div class="ws-grid">
+      <div class="ws-card">
+        <div class="ws-header">
+          <div class="ws-letter">A</div>
+          <div class="ws-name">Product + UX</div>
+        </div>
+        <div class="ws-body">
+          <div class="ws-desc">Full audit of all JITO sites. Wireframes for priority journeys. Common navigation and trust elements. Mobile-first forms. Plain-language content rewrite across all verticals.</div>
+          <span class="ws-lead">UX Lead + Content Lead</span>
+        </div>
+      </div>
+      <div class="ws-card">
+        <div class="ws-header">
+          <div class="ws-letter">B</div>
+          <div class="ws-name">Growth + Lifecycle</div>
+        </div>
+        <div class="ws-body">
+          <div class="ws-desc">City-wise and chapter-wise campaigns. WhatsApp journeys. Donor nurturing. Employer outreach sequences. Event follow-up automation across JEAP, Jobs, JBN, and Chapters.</div>
+          <span class="ws-lead">Growth Lead student</span>
+        </div>
+      </div>
+      <div class="ws-card">
+        <div class="ws-header">
+          <div class="ws-letter">C</div>
+          <div class="ws-name">Data + Dashboards</div>
+        </div>
+        <div class="ws-body">
+          <div class="ws-desc">Application funnel tracking. Chapter activity dashboard. Job placement dashboard. Donor pipeline. Investor and founder pipeline. All feeding into one leadership view.</div>
+          <span class="ws-lead">Data Analyst student</span>
+        </div>
+      </div>
+      <div class="ws-card">
+        <div class="ws-header">
+          <div class="ws-letter">D</div>
+          <div class="ws-name">Ops + Governance</div>
+        </div>
+        <div class="ws-body">
+          <div class="ws-desc">SOPs for each vertical. Owner mapping. Turnaround time definitions. QA checklist mandatory before any page goes live. Vendor evaluation framework.</div>
+          <span class="ws-lead">Ops Lead student</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section class="section" id="roadmap">
+  <div class="section-label">Implementation</div>
+  <h2 class="section-title">Phased roadmap</h2>
+  <p class="section-body">Four phases across 12 months. Phase 1 costs nothing and can begin this week.</p>
+  <div class="phases-grid">
+    <div class="phase-card">
+      <div class="phase-header">
+        <div class="phase-tag">Phase 1</div>
+        <div class="phase-title">Quick Wins</div>
+        <div class="phase-time">0 to 30 days</div>
+      </div>
+      <div class="phase-budget">Nil to Rs 5,000</div>
+      <div class="phase-items">
+        <div class="phase-item"><div class="phase-dot"></div>Site audit: fix Spring Sale popup, placeholder text, temp URL for CFE</div>
+        <div class="phase-item"><div class="phase-dot"></div>Fix JITO World App OTP crash</div>
+        <div class="phase-item"><div class="phase-dot"></div>Map all vertical owners, define turnaround SLAs</div>
+        <div class="phase-item"><div class="phase-dot"></div>JEAP eligibility wizard live</div>
+        <div class="phase-item"><div class="phase-dot"></div>Leadership KPI dashboard v1 (Looker Studio, free)</div>
+        <div class="phase-item"><div class="phase-dot"></div>WhatsApp broadcast templates to all 73 chapters</div>
+      </div>
+    </div>
+    <div class="phase-card">
+      <div class="phase-header">
+        <div class="phase-tag">Phase 2</div>
+        <div class="phase-title">Core Systems</div>
+        <div class="phase-time">30 to 90 days</div>
+      </div>
+      <div class="phase-budget">Rs 10,000 to Rs 25,000</div>
+      <div class="phase-items">
+        <div class="phase-item"><div class="phase-dot"></div>JEAP MVP: smart form, doc checklist, status tracker, nudges</div>
+        <div class="phase-item"><div class="phase-dot"></div>JEAP doc verification with OCR</div>
+        <div class="phase-item"><div class="phase-dot"></div>Shared CRM setup (HubSpot or Zoho free tier)</div>
+        <div class="phase-item"><div class="phase-dot"></div>JITO Jobs placement outcomes dashboard</div>
+        <div class="phase-item"><div class="phase-dot"></div>Unified national content calendar</div>
+        <div class="phase-item"><div class="phase-dot"></div>JIIF pitch submission portal (Airtable)</div>
+      </div>
+    </div>
+    <div class="phase-card">
+      <div class="phase-header">
+        <div class="phase-tag">Phase 3</div>
+        <div class="phase-title">Growth and Scale</div>
+        <div class="phase-time">3 to 6 months</div>
+      </div>
+      <div class="phase-budget">Rs 15,000 to Rs 30,000</div>
+      <div class="phase-items">
+        <div class="phase-item"><div class="phase-dot"></div>Unified member CRM across all verticals</div>
+        <div class="phase-item"><div class="phase-dot"></div>JBN deal flow tracker and chapter leaderboard</div>
+        <div class="phase-item"><div class="phase-dot"></div>JITO Minority scheme finder and application flow</div>
+        <div class="phase-item"><div class="phase-dot"></div>JATF mentorship matching</div>
+        <div class="phase-item"><div class="phase-dot"></div>JITO Sports athlete discovery portal</div>
+        <div class="phase-item"><div class="phase-dot"></div>JEAP alumni network launch</div>
+      </div>
+    </div>
+    <div class="phase-card">
+      <div class="phase-header">
+        <div class="phase-tag">Phase 4</div>
+        <div class="phase-title">Excellence</div>
+        <div class="phase-time">6 to 12 months</div>
+      </div>
+      <div class="phase-budget">Rs 20,000 to Rs 40,000</div>
+      <div class="phase-items">
+        <div class="phase-item"><div class="phase-dot"></div>One member identity across all JITO products (SSO)</div>
+        <div class="phase-item"><div class="phase-dot"></div>Unified data warehouse and predictive targeting</div>
+        <div class="phase-item"><div class="phase-dot"></div>Matrimony trust and onboarding overhaul</div>
+        <div class="phase-item"><div class="phase-dot"></div>JIIF annual Startup Challenge</div>
+        <div class="phase-item"><div class="phase-dot"></div>JITO International digital integration</div>
+        <div class="phase-item"><div class="phase-dot"></div>Donor and community intelligence layer</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESOURCE MODEL -->
+<section style="background:var(--white);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="section">
+    <div class="section-label">Team Structure</div>
+    <h2 class="section-title">The volunteer model</h2>
+    <p class="section-body">
+      JEAP has helped 1,010+ students. Even if 2% return as volunteers, that is 20+ dedicated contributors
+      with lived knowledge of the exact process they are improving. This plan is built on that asset.
+    </p>
+    <div class="resource-grid">
+      <div class="resource-card">
+        <div class="resource-role">Program Advisor</div>
+        <div class="resource-model">Owns overall plan. Coordinates across verticals. Runs monthly product review with JITO heads.</div>
+        <div class="resource-cost">Nil</div>
+        <div class="resource-cost-label">Community contribution</div>
+      </div>
+      <div class="resource-card">
+        <div class="resource-role">JEAP Product + Ops Lead</div>
+        <div class="resource-model">Owns JEAP journey redesign end to end: form, docs, status tracker, helpdesk. Preferred: JEAP beneficiary.</div>
+        <div class="resource-cost">Nil to Rs 5K/mo</div>
+        <div class="resource-cost-label">1-2 student beneficiaries</div>
+      </div>
+      <div class="resource-card">
+        <div class="resource-role">Tech Lead</div>
+        <div class="resource-model">JITO World App bug fixes, JEAP form, integrations. Preferred: JEAP beneficiary with dev background.</div>
+        <div class="resource-cost">Nil to Rs 5K/mo</div>
+        <div class="resource-cost-label">1-2 students (stipend optional)</div>
+      </div>
+      <div class="resource-card">
+        <div class="resource-role">Growth + Content Lead</div>
+        <div class="resource-model">Content calendar, WhatsApp automation, city campaigns, chapter kits. 70% of output AI-assisted.</div>
+        <div class="resource-cost">Nil to Rs 3K/mo</div>
+        <div class="resource-cost-label">1 student, rotating per semester</div>
+      </div>
+      <div class="resource-card">
+        <div class="resource-role">Data Analyst</div>
+        <div class="resource-model">All dashboards, KPIs, CRM setup. Looker Studio and Airtable handle 80% of it.</div>
+        <div class="resource-cost">Nil</div>
+        <div class="resource-cost-label">1 student volunteer</div>
+      </div>
+      <div class="resource-card">
+        <div class="resource-role">QA + Content Pod</div>
+        <div class="resource-model">Site audit, broken links, copy rewrites, testing. 5-10 hours per week per person.</div>
+        <div class="resource-cost">Nil</div>
+        <div class="resource-cost-label">3-4 students, part-time</div>
+      </div>
+      <div class="resource-card">
+        <div class="resource-role">Chapter Ambassadors x20</div>
+        <div class="resource-model">City-level outreach, student connect, JEAP awareness in their city. Sourced from JEAP alumni first.</div>
+        <div class="resource-cost">Nil to Rs 2K/mo each</div>
+        <div class="resource-cost-label">JEAP alumni volunteering back</div>
+      </div>
+      <div class="resource-card">
+        <div class="resource-role">Ops + Governance Lead</div>
+        <div class="resource-model">SOPs, owner mapping, SLA tracking, vendor evaluation. Runs the coordination layer.</div>
+        <div class="resource-cost">Nil</div>
+        <div class="resource-cost-label">1 student volunteer</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUDGET -->
+<section class="section" id="budget">
+  <div class="section-label">Investment Required</div>
+  <h2 class="section-title">Realistic budget</h2>
+  <p class="section-body">
+    The vast majority of this plan runs on free tools and volunteer time. The numbers below reflect only
+    tooling costs, minimal stipends, and a small ad spend. Start free, prove value, scale spend only when outcomes are visible.
+  </p>
+  <div class="budget-table-wrap">
+    <div class="budget-row header">
+      <div class="budget-cell">Category</div>
+      <div class="budget-cell">Phase 1 (0-30 days)</div>
+      <div class="budget-cell">Phase 2 (1-3 months)</div>
+      <div class="budget-cell">Phase 3-4 (3-12 months)</div>
+      <div class="budget-cell">Annualized</div>
+    </div>
+    <div class="budget-row">
+      <div class="budget-cell">Technology (App, JEAP form, integrations)</div>
+      <div class="budget-cell">Nil</div>
+      <div class="budget-cell">Rs 5-10K (auth tools, WhatsApp API)</div>
+      <div class="budget-cell">Rs 10-20K (SSO, infra)</div>
+      <div class="budget-cell">Rs 15-30K/year</div>
+    </div>
+    <div class="budget-row">
+      <div class="budget-cell">AI Tools (chatbot, OCR, email, SEO)</div>
+      <div class="budget-cell">Nil (free tiers)</div>
+      <div class="budget-cell">Rs 1-3K/month</div>
+      <div class="budget-cell">Rs 2-5K/month</div>
+      <div class="budget-cell">Rs 25-60K/year</div>
+    </div>
+    <div class="budget-row">
+      <div class="budget-cell">Digital Marketing (paid ads, JEAP Tier 2)</div>
+      <div class="budget-cell">Nil</div>
+      <div class="budget-cell">Rs 5-10K (test campaigns)</div>
+      <div class="budget-cell">Rs 10-20K (scaled)</div>
+      <div class="budget-cell">Rs 20-30K/year</div>
+    </div>
+    <div class="budget-row">
+      <div class="budget-cell">Team stipends (student leads only)</div>
+      <div class="budget-cell">Nil</div>
+      <div class="budget-cell">Rs 5-15K/month (3-4 leads)</div>
+      <div class="budget-cell">Rs 10-25K/month (8-10 people)</div>
+      <div class="budget-cell">Rs 1.2-3L/year</div>
+    </div>
+    <div class="budget-row">
+      <div class="budget-cell">Chapter Ambassador Stipends (20 people)</div>
+      <div class="budget-cell">Nil</div>
+      <div class="budget-cell">Nil (template-based)</div>
+      <div class="budget-cell">Rs 2K x 20 = Rs 40K</div>
+      <div class="budget-cell">Rs 40-50K/year</div>
+    </div>
+    <div class="budget-row">
+      <div class="budget-cell" style="font-weight:700;">Total Estimate</div>
+      <div class="budget-cell" style="color:var(--gold);font-weight:700;">Nil to Rs 5K</div>
+      <div class="budget-cell" style="color:var(--gold);font-weight:700;">Rs 15-40K</div>
+      <div class="budget-cell" style="color:var(--gold);font-weight:700;">Rs 60K to 1.2L</div>
+      <div class="budget-cell" style="color:var(--gold);font-weight:700;">Rs 1.5 to 4.5L/year</div>
+    </div>
+  </div>
+  <p style="margin-top:16px;font-size:13px;color:var(--ink-muted);font-style:italic;">
+    Key principle: start free and prove value. Looker Studio, HubSpot free tier, Airtable free, and WhatsApp Business API
+    at basic volume cost almost nothing. Scale spend only once a vertical shows measurable outcomes.
+  </p>
+</section>
+
+<!-- KPI -->
+<section style="background:var(--white);border-top:1px solid var(--border);">
+  <div class="section">
+    <div class="section-label">Measurement</div>
+    <h2 class="section-title">KPI framework</h2>
+    <p class="section-body">Tracking is set up from week one, not as an afterthought. Each vertical has its own funnel view, all feeding into one leadership dashboard.</p>
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-vertical">JEAP</div>
+        <div class="kpi-title">Application Funnel</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Started to completed application rate</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Docs missing per applicant</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Average review time</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Sanction rate</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Disbursal time</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Repayment start rate</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-vertical">JITO Jobs</div>
+        <div class="kpi-title">Placement Funnel</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Candidate registrations</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Employer activations</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Applications per candidate</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Interviews scheduled</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Placements made</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Chapter-wise conversion rate</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-vertical">JBN + JPoint</div>
+        <div class="kpi-title">Business Deal Flow</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Asks posted</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Referrals made</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Meetings booked</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Deals closed</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Opportunity value influenced</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Chapter leaderboard position</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-vertical">Chapters</div>
+        <div class="kpi-title">Engagement</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Active users per vertical</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Repeat engagement rate</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>City penetration score</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Chapter participation rate</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>NPS and support satisfaction</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-vertical">JIIF</div>
+        <div class="kpi-title">Startup Pipeline</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Founder applications received</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Mentor matches made</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Investor introductions</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Companies progressed to funding</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-vertical">JEAP Impact</div>
+        <div class="kpi-title">Community Return</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Total students benefited (cumulative)</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Total corpus disbursed</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Beneficiaries now volunteering as leads</div>
+        <div class="kpi-metric"><div class="kpi-dot"></div>Alumni referral applications</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-text">JITO Digital<br><em>Transformation Plan 2026</em></div>
+      <div style="margin-top:16px;font-size:13px;color:rgba(255,255,255,0.35);">For discussion with JITO leadership. April 2026.</div>
+    </div>
+    <div class="footer-right">
+      <div class="footer-author">Prepared by <strong>Prarthana Jain</strong></div>
+      <div class="footer-tag">Aarthik Sudhaarta. Shiksha. Seva.</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
